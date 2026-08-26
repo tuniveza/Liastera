@@ -1,5 +1,5 @@
 #!/usr/bin/env perl
-# Liaster (TXT variant)
+# Liastera (TXT variant)
 # Scans the current directory for .webm/.mp4/.mkv files, sorts them
 # naturally by the numbers in their filenames, writes a plain-text
 # playlist, then opens it in mpv. Run this from inside the folder of

@@ -1,5 +1,5 @@
 #!/usr/bin/env perl
-# Liaster (M3U8 variant)
+# Liastera (M3U8 variant)
 # Scans the current directory for .webm/.mp4 files, sorts them naturally by
 # the numbers in their filenames, writes an .m3u8 playlist, then opens it
 # in mpv. Run this from inside the folder of videos you want to play.

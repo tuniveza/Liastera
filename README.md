@@ -1,6 +1,6 @@
-# Liaster
+# Liastera
 
-Liaster is a small playlist-creation tool for [mpv](https://mpv.io/). Point it at a
+Liastera is a small playlist-creation tool for [mpv](https://mpv.io/). Point it at a
 folder of videos and it will:
 
 1. find the video files in the current directory,
@@ -17,13 +17,13 @@ ship).
 
 | Folder | Script | Playlist format | Matched file types |
 |---|---|---|---|
-| [liaster-m3u8/](liaster-m3u8/) | [liaster-m3u8.pl](liaster-m3u8/liaster-m3u8.pl) | `.m3u8` (`#EXTM3U`) | `.webm`, `.mp4` |
-| [liaster-txt/](liaster-txt/) | [liaster-txt.pl](liaster-txt/liaster-txt.pl) | `.txt` (one path per line) | `.webm`, `.mp4`, `.mkv` |
+| [liastera-m3u8/](liastera-m3u8/) | [liastera-m3u8.pl](liastera-m3u8/liastera-m3u8.pl) | `.m3u8` (`#EXTM3U`) | `.webm`, `.mp4` |
+| [liastera-txt/](liastera-txt/) | [liastera-txt.pl](liastera-txt/liastera-txt.pl) | `.txt` (one path per line) | `.webm`, `.mp4`, `.mkv` |
 
 Both scripts work the same way — pick whichever playlist format your player
 setup expects, or whichever variant covers the file types you have.
 
-[liaster-bat/](liaster-bat/) contains older Windows batch launchers (`pm.bat`,
+[liastera-bat/](liastera-bat/) contains older Windows batch launchers (`pm.bat`,
 `pt.bat`) from before the Perl rewrite. They're kept for reference but predate
 the current scripts and aren't required — see the note in that folder.
 
@@ -34,11 +34,11 @@ the current scripts and aren't required — see the note in that folder.
 
 ## Usage
 
-1. Copy the script for the variant you want (e.g. `liaster-m3u8.pl`) into the
+1. Copy the script for the variant you want (e.g. `liastera-m3u8.pl`) into the
    folder containing your video files.
 2. Run it from that folder:
    ```
-   perl liaster-m3u8.pl
+   perl liastera-m3u8.pl
    ```
 3. When prompted, type a name for the playlist. The script writes
    `<name>.m3u8` (or `<name>.txt`), lists the sorted files it found, and opens
