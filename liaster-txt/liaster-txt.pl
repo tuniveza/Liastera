@@ -1,3 +1,10 @@
+#!/usr/bin/env perl
+# Liaster (TXT variant)
+# Scans the current directory for .webm/.mp4/.mkv files, sorts them
+# naturally by the numbers in their filenames, writes a plain-text
+# playlist, then opens it in mpv. Run this from inside the folder of
+# videos you want to play.
+
 my @files = grep { /\.(webm|mp4|mkv)$/i } glob("*"); # get all .webm, .mp4 and .mkv files in current directory
 
 
@@ -21,7 +28,7 @@ chomp(my $variable = <STDIN>);
 my $output_file = $variable . ".txt";
 
 open(my $fh, '>', $output_file) or die "Cannot Open File '$output_file' $!";
-    
+
 # print sorted filenames
 foreach my $file (@files) {
     print "$file\n";

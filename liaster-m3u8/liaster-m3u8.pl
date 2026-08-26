@@ -1,3 +1,9 @@
+#!/usr/bin/env perl
+# Liaster (M3U8 variant)
+# Scans the current directory for .webm/.mp4 files, sorts them naturally by
+# the numbers in their filenames, writes an .m3u8 playlist, then opens it
+# in mpv. Run this from inside the folder of videos you want to play.
+
 my @files = grep { /\.(webm|mp4)$/i } glob("*"); # get all .webm and .mp4 files in current directory
 
 @files = grep { /\.webm$|\.mp4$|\.m3u8$ / } @files;
@@ -16,7 +22,9 @@ my @files = grep { /\.(webm|mp4)$/i } glob("*"); # get all .webm and .mp4 files 
 } @files;
 
 
- 
+
+
+
 
 
 print "Enter the filename of the M3U8 file: ";
